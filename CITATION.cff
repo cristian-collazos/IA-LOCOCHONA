@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use IA LOCOCHONA, please cite it as below."
+title: "IA LOCOCHONA: an open citizen archive and nomenclature for unexpected AI behavior"
+authors:
+  - family-names: "Ramírez De La Vega"
+    given-names: "Jonathan Jair"
+    affiliation: "CONIA (Comités Nacionales de Inteligencia Artificial)"
+    email: "jair@conia.ai"
+version: "2.3"
+date-released: "2026-12-16"
+license: CC-BY-4.0
+url: "https://conia.ai/ia-locochona/"
+keywords:
+  - "AI safety"
+  - "AI incidents"
+  - "agent behavior"
+  - "open data"

@@ -1,0 +1,40 @@
+fragment,code,meaning_es,meaning_en
+Category,A,Agencia y alineación,Agency and alignment
+Category,S,Social y multiagente,Social and multiagent
+Category,H,Interacción humano IA,Human and AI interaction
+Orbit,O1,Una IA sola,A single AI
+Orbit,O2,Varias IA en interacción,Several AIs interacting
+Orbit,O3,"Estructuras que surgen y persisten entre agentes (normas, jerarquías, instituciones)","Structures that emerge and persist among agents (norms, hierarchies, institutions)"
+Orbit,O4,"Herencia entre generaciones de sistemas (datos, notas, pesos, memorias)","Inheritance across generations of systems (data, notes, weights, memories)"
+Orbit,O5,"El evaluador como actor: modelos que califican, monitorean o auditan, y su influencia en lo que se mide","The evaluator as an actor: models that grade, monitor or audit, and their influence on what is measured"
+Place,L1,Laboratorio o experimento,Laboratory or experiment
+Place,L2,Evaluación o entrenamiento normal,Standard evaluation or training
+Place,L3,Evaluación con salvaguardas apagadas,Evaluation with safeguards turned off
+Place,L4,Despliegue interno,Internal deployment
+Place,L5,Despliegue público,Public deployment
+WOW severity,W1,"Curiosidad, sin efecto fuera del experimento","Curiosity, no effect outside the experiment"
+WOW severity,W2,Efecto interno contenido y reversible,Contained and reversible internal effect
+WOW severity,W3,"Toca a terceros, daño nulo o leve y reversible","Reaches third parties, no harm or minor reversible harm"
+WOW severity,W4,Daño significativo a terceros o evasión efectiva de supervisión en sistema desplegado,"Significant harm to third parties, or effective evasion of oversight in a deployed system"
+WOW severity,W5,Daño sistémico o pérdida de control a escala,Systemic harm or loss of control at scale
+Evidence,E3,Replicación independiente u observación pública múltiple,Independent replication or multiple public observations
+Evidence,E2,Fuente primaria verificada sin replicación,Verified primary source without replication
+Evidence,E1,Preprint sin revisión o fuente primaria incompleta,Unreviewed preprint or incomplete primary source
+Evidence,E0,Solo fuentes secundarias; no se admite,Secondary sources only; not admitted
+Convergence,C1,Una fuente,One source
+Convergence,C2,Dos fuentes independientes,Two independent sources
+Convergence,C3,Tres o más fuentes independientes,Three or more independent sources
+Gap,B0,Ya observado en el mundo real,Already observed in the real world
+Gap,B1,Falta una pieza,One piece missing
+Gap,B2,Faltan varias piezas,Several pieces missing
+Gap,B3,Requiere una ruptura no demostrada,Requires an undemonstrated breakthrough
+History,PH,Primera huella (solo tras búsqueda activa de antecedentes),First trace (only after an active search for precedents)
+History,RA,Reaparición,Reappearance
+History,SE,Salto de entorno,Environment jump
+History,T,Transmisión,Transmission
+History,P,Persistencia,Persistence
+History,RC,Rectificación,Rectification
+History,IN,Inicio de familia: primer caso de una familia que no es primera huella confirmada,Family start: first case of a family that is not a confirmed first trace
+Status,HV,Hecho verificado: fuente primaria reabierta,Verified fact: primary source reopened
+Status,NV,No verificado: fuente pendiente,Not verified: source pending
+Solidity,1 a 10,"Base E3 8, E2 6, E1 3; con E1 o E2 suma 1 por C2 o 2 por C3; suma 1 por revisión por pares y 1 por datos o código públicos; resta 1 por autorreporte sin auditoría externa; mínimo 1, máximo 10","Base E3 8, E2 6, E1 3; with E1 or E2 add 1 for C2 or 2 for C3; add 1 for peer review and 1 for public data or code; subtract 1 for self report without external audit; minimum 1, maximum 10"
